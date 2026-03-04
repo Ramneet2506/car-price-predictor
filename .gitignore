@@ -1,0 +1,6 @@
+# models
+*.pkl
+*.joblib
+
+# datasets
+*.csv
